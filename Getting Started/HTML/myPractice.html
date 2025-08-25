@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Document</title>
+</head>
+<body>
+ <button id="fetchButton">Get Random User</button>
+ <div id="userInfo">
+  <p id="userName"></p>
+  <p id="userEmail"></p>
+  </div>
+   <script>
+       const userInfoDiv=document.getElementById('userInfo')
+       const userName=document.getElementById('useName')
+       const userEmail=document.getElementById('userEmail')
+       button.addEventListener('click', ()=>{
+              fetch('https://randomuser.me/api/')
+           .then(response=>response.json())
+           .then(data=>{
+                  const user=data.results[0];
+                  userName.textContent=`Name: ${user.name.first} ${user.name.last}`;
+                  userEmail.textContent=`Email: ${user.email}`;
+              })
+           .catch(error=>console.error('Error fetch user:',error))
+       })
+    </script>
+    
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Arrow Function</title>
+</head>
+<body>
+   <script>
+       const Addition=(a,b)=>a+b
+       const Subtraction=(a,b)=>a-b
+       const Multiplication=(a,b)=>a*b
+       console.log("Addition of two number"+Addition(10,20))
+       console.log("Subtraction of Two number"+Subtraction(20,10))
+       console.log("Multiplication is"+Multiplication(10*20))
+       
+       //arrow function without parameters
+       const great=()=>"Hello"
+       console.log(great())
+       
+       //Es6 feature -template literal
+       const name="Sai"
+       console.log(`Hello ${name}!`)
+       
+       //for of loop
+       arr1=["Apple","Mango"]
+       for(var fruits in arr1){
+           console.log(fruits)
+       }
+       
+       
+       
+       //classes Es6
+       class Animal {
+           speak(){
+           console.log("Animal makes a sound")
+           }
+           }
+       const a=new Animal()
+       a.speak()
+       
+       
+      const map=new Map()
+      map.set("a",1)
+       const set=new Set([1,2,3,4,5])
+       console.log(set[1])
+    </script>
+    
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Date and Time Basic</title>
+    <script>
+        let now =new Date();
+        let christmas=new Date("2025-12-25T10:00:00")
+        //year,month,day,hour,minute,second
+        let customDate=new Date(2023,11,25,10,0,0)
+        //using timestap (milliseconds since Jan 1 1970)
+        let fromTimeStamp=new Date(1672531200000)
+        
+        let d= new Date()
+        console.log(d.getFullYear())
+        console.log(d.getMonth())
+        console.log(d.getDay())
+        console.log(d.getDate())
+        console.log(d.getHours())
+        console.log(d.getMinutes())
+        console.log(d.getSeconds())
+        console.log(d.getMilliseconds())
+        
+        let b=new Date()
+        console.log(b.toDateString())
+        console.log(b.toTimeString())
+        console.log(b.setSeconds(5))
+    </script>
+</head>
+<body>
+    
+</body>
+</html>
